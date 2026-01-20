@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tiramisu Heaven - Reviews</title>
+<link rel="stylesheet" href="style.css">
+<style>
+    body{
+  background-color: #fff8f0;;
+  color: #090909;
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">TIRAMISU HEAVEN</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="items.html">Cakes</a>
+<a href="cart.html">My Cart</a>
+<a href="review.html">Reviews</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<section class="reviews">
+<h2>Customer Reviews</h2>
+<input type="text" id="rName" placeholder="Your Name">
+<br>
+<br>
+<select id="rRate">
+<option>⭐</option>
+<option>⭐⭐</option>
+<option>⭐⭐⭐</option>
+<option>⭐⭐⭐⭐</option>
+<option>⭐⭐⭐⭐⭐</option>
+</select>
+<br>
+<br>
+<textarea id="rText" placeholder="Write your review"></textarea>
+<br>
+<br>
+<button onclick="addReview()">Submit Review</button>
+
+
+<div id="reviewBox"></div>
+</section>
+<br>
+<footer>
+©  Tiramisu Heaven
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

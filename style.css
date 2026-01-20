@@ -1,0 +1,146 @@
+body {
+font-family: 'Lato', sans-serif;
+background: url('images/background.jpg') center/cover no-repeat;
+margin: 0;
+color: #5a3e2b;
+}
+header {
+display: flex;
+justify-content: space-between;
+padding: 20px 40px;
+background: rgba(255,241,229,0.95);
+position: sticky;
+top: 0;
+}
+header .logo {
+font-family: 'Playfair Display', serif;
+font-size: 28px;
+font-weight: 700;
+color: #7a4a2e;
+}
+nav a {
+margin-left: 20px;
+text-decoration: none;
+color: #5a3e2b;
+font-weight: 500;
+}
+nav a:hover {
+color: #a15d3a;
+}
+.hero {
+background: url('tir.jpg') center/cover no-repeat;
+padding: 120px 20px;
+text-align: center;
+color: white;
+background-color: rgba(0,0,0,0.3);
+background-blend-mode: darken;
+}
+.hero h1 {
+font-family: 'Playfair Display', serif;
+font-size: 50px;
+}
+.hero p {
+font-size: 20px;
+margin: 10px 0 20px;
+}
+.btn {
+background-color: #7a4a2e;
+color: white;
+width: 300px;
+  height: 200px;
+  padding: 20px;
+text-decoration: none;
+border-radius: 6px;
+}
+.btn:hover {
+background-color: #a15d3a;
+}
+
+
+/* Menu container */
+#cakeList {
+  max-width: 900px;
+  margin: 40px auto;
+  background: rgba(255, 248, 240, 0.95);
+  border-radius: 12px;
+  padding: 20px;
+}
+.contact {
+  background-color: #fff8f0;;
+  padding: 60px 20px;
+  min-height: calc(100vh - 160px); /* keeps footer at bottom */
+  color: #090909;
+}
+.contact input,
+.contact textarea {
+  width: 50%;             /* makes boxes wider */
+  padding: 15px 18px;      /* increases height */
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #c7b1a0;
+  box-sizing: border-box;
+}
+
+/* Center & enlarge Send button */
+.contact button {
+  display: block;          /* allows centering */
+  margin: 30px auto;       /* centers horizontally */
+  width: 200px;            /* increases button size */
+  padding: 16px 0;         /* increases height */
+  font-size: 20px;         /* bigger text */
+  background-color: #7a4a2e;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.contact button:hover {
+  background-color: #a15d3a;
+}
+/* Center Submit Review button */
+.reviews button {
+  display: block;          /* enables centering */
+  margin: 30px auto;       /* centers horizontally */
+  width: 220px;            /* button size */
+  padding: 14px 0;
+  font-size: 18px;
+  background-color: #7a4a2e;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.reviews button:hover {
+  background-color: #a15d3a;
+}
+/* Bigger input & textarea for Reviews */
+.reviews input,
+.reviews textarea {
+  width: 50%;               /* full width */
+  padding: 16px 18px;        /* increases box height */
+  font-size: 17px;           /* bigger text */
+  border-radius: 8px;
+  border: 1px solid #c7b1a0;
+  box-sizing: border-box;
+}
+
+/* Make review textarea taller */
+.reviews textarea {
+  height: 180px;             /* increase review box size */
+  resize: vertical;
+}
+/* Bigger rating dropdown */
+.reviews select {
+  width: 50%;               /* same width as other boxes */
+  padding: 16px 18px;        /* increase height */
+  font-size: 18px;           /* bigger stars */
+  border-radius: 8px;
+  border: 1px solid #c7b1a0;
+  background-color: #fff;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+
